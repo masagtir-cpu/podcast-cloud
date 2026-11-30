@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://masagtir-cpu.github.io/podcast-cloud/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>テックウィークリー 2026年11月30日</title>
+      <description>1. 生成AIスタートアップ「Sakana AI」が早ければ来年の株式上場を目指す / 2. Google開発トップが明言した「AIがAIを作る力」による競争力強化 / 3. Anthropicの理論的突破と英中銀総裁の言及に見る「AIによる暗号解読」の脅威</description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-11-30-tech-weekly</guid>
+      <enclosure url="https://github.com/masagtir-cpu/podcast-cloud/releases/download/episodes/2026-11-30_tech-weekly.mp3" length="7589420" type="audio/mpeg"/>
+      <itunes:duration>00:10:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>テックウィークリー 2026年11月23日</title>
       <description>OpenAI主任科学者が「AI開発の上限設定」を提案―指標はパープレキシティ / 巨大化するAIインフラ戦力―オラクルの資金確保とSpaceXの自家発電型インフラ / 【続報】韓国の入試AI不正問題が拡大―教育相の辞任と厳格な検査実施へ発展</description>
       <pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
