@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://masagtir-cpu.github.io/podcast-cloud/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>テックウィークリー 2026年12月07日</title>
+      <description>NVIDIAが内部統制の不備により年次報告書の提出を延期 / YouTubeが「完全AI制作の楽曲」を収益分配の対象外に設定 / AI悪用・ディープフェイクに対抗する「人間証明」技術の実用化が進展</description>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-07-tech-weekly</guid>
+      <enclosure url="https://github.com/masagtir-cpu/podcast-cloud/releases/download/episodes/2026-12-07_tech-weekly.mp3" length="7292204" type="audio/mpeg"/>
+      <itunes:duration>00:10:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>テックウィークリー 2026年11月30日</title>
       <description>1. 生成AIスタートアップ「Sakana AI」が早ければ来年の株式上場を目指す / 2. Google開発トップが明言した「AIがAIを作る力」による競争力強化 / 3. Anthropicの理論的突破と英中銀総裁の言及に見る「AIによる暗号解読」の脅威</description>
       <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
