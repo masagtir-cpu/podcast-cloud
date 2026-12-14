@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://masagtir-cpu.github.io/podcast-cloud/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>テックウィークリー 2026年12月14日</title>
+      <description>12月19日に迫る期限：国内約14万件のサーバー証明書が強制失効へ / 「200体のAI社員」を人が統治する：NECが運用開始した次世代の労働モデル / 「1人で60カ国を攻撃か」：中国系ハッカーによる大規模サイバー攻撃の衝撃</description>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-14-tech-weekly</guid>
+      <enclosure url="https://github.com/masagtir-cpu/podcast-cloud/releases/download/episodes/2026-12-14_tech-weekly.mp3" length="6419564" type="audio/mpeg"/>
+      <itunes:duration>00:08:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>テックウィークリー 2026年12月07日</title>
       <description>NVIDIAが内部統制の不備により年次報告書の提出を延期 / YouTubeが「完全AI制作の楽曲」を収益分配の対象外に設定 / AI悪用・ディープフェイクに対抗する「人間証明」技術の実用化が進展</description>
       <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
