@@ -13,6 +13,15 @@
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://masagtir-cpu.github.io/podcast-cloud/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>テックウィークリー 2026年12月21日</title>
+      <description>1. 中国主導の「世界AI協力機構」が始動：AIの国際秩序とガバナンスを巡る米中主導権争い / 2. AIビジネスのコストと課題：OpenAIへの融資条件厳格化と企業のAI利用料増大 / 3. AI時代のセキュリティとプライバシー：Geminiチャットタイトル漏洩問題と脆弱性急増の影</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-tech-weekly</guid>
+      <enclosure url="https://github.com/masagtir-cpu/podcast-cloud/releases/download/episodes/2026-12-21_tech-weekly.mp3" length="9085580" type="audio/mpeg"/>
+      <itunes:duration>00:12:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>テックウィークリー 2026年12月14日</title>
       <description>12月19日に迫る期限：国内約14万件のサーバー証明書が強制失効へ / 「200体のAI社員」を人が統治する：NECが運用開始した次世代の労働モデル / 「1人で60カ国を攻撃か」：中国系ハッカーによる大規模サイバー攻撃の衝撃</description>
       <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
