@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "テックウィークリー 2026年12月28日",
+    "file": "2026-12-28_tech-weekly.mp3",
+    "url": "https://github.com/masagtir-cpu/podcast-cloud/releases/download/episodes/2026-12-28_tech-weekly.mp3",
+    "bytes": 7886924,
+    "seconds": 657,
+    "summary": "1. 2028年に向け急拡大する米国のAI計算能力と、先端半導体へのリソース集中 / 2. 「AI時代にエンジニアに残される仕事」と、知能爆発へ向けた思考の維持 / 3. 暗号基盤の安全性評価に関わる「SHA-512に対する新衝突攻撃」の発表"
+  },
+  {
     "date": "2026-12-21",
     "title": "テックウィークリー 2026年12月21日",
     "file": "2026-12-21_tech-weekly.mp3",
